@@ -1,0 +1,140 @@
+[
+  {
+    "description": "  As a user\n  I want to select a movie and a seat\n  So that I can proceed to the payment summary",
+    "elements": [
+      {
+        "description": "",
+        "id": "cinépolis-movie-booking-flow;successfully-select-a-seat-in-row-b-and-proceed",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Successfully select a seat in Row B and proceed",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 796793399
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 232500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "I navigate to the Cinépolis homepage",
+            "match": {
+              "location": "features\\step_definitions\\cinepolisindia.steps.js:11"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 9817700,
+              "error_message": "TypeError: Cannot read properties of undefined (reading 'getByRole')\n    at new CinepolisHomePage (G:\\Playwright_class\\projectsetup\\pages\\cineHomePage.js:6:35)\n    at World.<anonymous> (G:\\Playwright_class\\projectsetup\\features\\step_definitions\\cinepolisindia.steps.js:12:16)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I select \"Pune\" as my city",
+            "match": {
+              "location": "features\\step_definitions\\cinepolisindia.steps.js:18"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I choose the cinema \"Cinépolis Seasons\" and movie \"RAJA SHIVAJI (MARATHI)\"",
+            "match": {
+              "location": "features\\step_definitions\\cinepolisindia.steps.js:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I select the first available date and time",
+            "match": {
+              "location": "features\\step_definitions\\cinepolisindia.steps.js:26"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I select the first available seat in Row \"B\"",
+            "match": {
+              "location": "features\\step_definitions\\cinepolisindia.steps.js:30"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 14,
+            "name": "I should be navigated to the Booking Summary page",
+            "match": {
+              "location": "features\\step_definitions\\cinepolisindia.steps.js:35"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 362599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2710557000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Smoke",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "cinépolis-movie-booking-flow",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Cinépolis Movie Booking Flow",
+    "tags": [],
+    "uri": "features\\cinepolisindia.feature"
+  }
+]
